@@ -30,8 +30,7 @@ int main(void){
 }
 
 //Can be used to run without making a akefile
-// yasim@WIN-F9V7B5QU3GS:~/OS/L3_Processes/Execution$ gcc execls.c -o run
-// yasim@WIN-F9V7B5QU3GS:~/OS/L3_Processes/Execution$ ./run
+
 
 
 // execl.exe: execl.o
