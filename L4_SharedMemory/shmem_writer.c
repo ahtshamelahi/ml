@@ -15,7 +15,7 @@ int main (int argc,char *argv[])
     key_t  mykey;
 
     if((id=shmget(123,100,PERM))==-1){
-        perror("Failed to create shared memory segment");
+        perror("Failed to create shared memory of the segment");
         return 1;
     }
 
